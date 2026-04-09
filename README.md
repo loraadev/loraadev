@@ -1,4 +1,4 @@
-# ✨ Olá, eu sou a Gabriela!
+# ✨ Oii, eu sou a Gabi!
 
 <p align="center">
   💻 Estudante de Engenharia da Computação <br>
@@ -39,15 +39,6 @@
   <img src="https://img.shields.io/badge/Git-000?style=for-the-badge&logo=git"/>
   <img src="https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github"/>
   <img src="https://img.shields.io/badge/GitLab-000?style=for-the-badge&logo=gitlab"/>
-</p>
-
----
-
-### 📊 Estatísticas
-
-<p align="center">
-  <img height="150em" src="https://github-readme-stats.vercel.app/api?username=loraadev&show_icons=true&theme=tokyonight"/>
-  <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=loraadev&layout=compact&theme=tokyonight"/>
 </p>
 
 ---
